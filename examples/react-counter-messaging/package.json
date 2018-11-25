@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "description": "React counter example",
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "repository": {
     "type": "git",
